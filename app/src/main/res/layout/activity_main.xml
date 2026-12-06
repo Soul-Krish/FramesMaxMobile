@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#121212">
+
+    <Button
+        android:id="@+id/selectVideoButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Video for Decoder Test"
+        android:backgroundTint="#FF6200EE"
+        android:textColor="#FFFFFF"/>
+        
+    <Button
+        android:id="@+id/testJniButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test C++ Interpolation API"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#FF03DAC5"
+        android:textColor="#000000"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/diagnosticsTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:text="Loading diagnostics..."/>
+
+    </ScrollView>
+</LinearLayout>
